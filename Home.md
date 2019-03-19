@@ -1,1 +1,24 @@
 # Week 1(12/03/2019-19/03/2019)
+0.	First the contact information was exchanged  between the members of the group it was decided that the main communication way it would be a Whats up group created for the project
+1.	Project idea : there were three main ideas our team members represented each of which as a main focus has the real life problems that needed a software solution 
+    Three main ideas:
+•	Dental Clinic 
+•	Distribution Company Management Software 
+•	Epoka Canteen Automation
+          After a consult made with the professor of the subject we decided to    proceed with the third topic “Epoka Canteen Automation”
+2.	Ina Hoxha member was chose as the team leader 
+3.	A brief discussion was made about the organization of the duties each member will have considering member knowledge and experience they have in each of the tasks that should be completed in the future.
+Some of the duties which will be need through analysis process are :
+•	Editor   Sonila Zaimaj,Bajram Cokaj
+•	Repo Master  Albi Cungu 
+•	Researcher    All of the members will contribute about this topic
+•	Tester            Alba Brozi, Sonila Zaimaj
+•	Ideas Analyzer    Alba Brozi, Ina Hoxha
+•	Client Representative  Ina Hoxha
+        Some other duties that would be valid in the implemention phase are :
+•	Security   Alba Brozi
+•	Database  Ina Hoxha
+•	Design     Sonila Zaimaj, Albi Cungu
+
+
+
