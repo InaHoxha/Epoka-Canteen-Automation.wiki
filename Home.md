@@ -6,7 +6,7 @@
 *	Distribution Company Management Software 
 *	Epoka Canteen Automation
           After a consult made with the professor of the subject we decided to    proceed with the third topic “Epoka Canteen Automation”
-3.	Ina Hoxha member was chose as the team leader 
+3.	Ina Hoxha member was chosen as the team leader 
 4.	A brief discussion was made about the organization of the duties each member will have considering member knowledge and experience they have in each of the tasks that should be completed in the future.
 Some of the duties which will be need through analysis process are :
 * 	Editor   Sonila Zaimaj,Bajram Cokaj
