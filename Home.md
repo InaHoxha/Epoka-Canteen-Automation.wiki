@@ -9,16 +9,16 @@
 2.	Ina Hoxha member was chose as the team leader 
 3.	A brief discussion was made about the organization of the duties each member will have considering member knowledge and experience they have in each of the tasks that should be completed in the future.
 Some of the duties which will be need through analysis process are :
-•	Editor   Sonila Zaimaj,Bajram Cokaj
-•	Repo Master  Albi Cungu 
-•	Researcher    All of the members will contribute about this topic
-•	Tester            Alba Brozi, Sonila Zaimaj
-•	Ideas Analyzer    Alba Brozi, Ina Hoxha
-•	Client Representative  Ina Hoxha
+* 	Editor   Sonila Zaimaj,Bajram Cokaj
+* 	Repo Master  Albi Cungu 
+* 	Researcher    All of the members will contribute about this topic
+* 	Tester            Alba Brozi, Sonila Zaimaj
+*	Ideas Analyzer    Alba Brozi, Ina Hoxha
+*	Client Representative  Ina Hoxha
         Some other duties that would be valid in the implemention phase are :
-•	Security   Alba Brozi
-•	Database  Ina Hoxha
-•	Design     Sonila Zaimaj, Albi Cungu
+*	Security   Alba Brozi
+*	Database  Ina Hoxha
+*	Design     Sonila Zaimaj, Albi Cungu
 
 
 
