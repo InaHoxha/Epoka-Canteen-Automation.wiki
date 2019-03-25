@@ -1,6 +1,6 @@
 # Week 3
 * Discussed with the whole group about the functionalities that our software will have.
-* Listed all the pages the software will have.
+* Listed all the pages the software will have. (web based app)
 * Started a research for the php frameworks that will be used.  
 The framework will be chosen from this list:
      * Laravel
