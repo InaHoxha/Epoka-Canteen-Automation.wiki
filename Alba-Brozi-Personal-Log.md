@@ -1,7 +1,7 @@
 # Week 3
 * Discussed with the whole group about the functionalities that our software will have.
 * Listed all the pages the software will have.
-* Started a research for the php frameworks that will be used. 
+* Started a research for the php frameworks that will be used. \n
 The framework will be chosen from this list: 
 * Laravel
 * Symphony
