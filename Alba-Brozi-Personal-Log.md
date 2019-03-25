@@ -1,3 +1,13 @@
+# Week 3
+* Discussed with the whole group about the functionalities that our software will have.
+* Listed all the pages the software will have.
+* Started a research for the php frameworks that will be used. 
+       The framework will be chosen from this list:
+             * Laravel
+             * Symphony
+             * CakePHP
 # Week 2
-
+* Decided the idea of the project out of three.
+* Divided the work and responsibilities within the group.
+* Created a github account and resolved the flagged account problem.
 # Week 1
