@@ -1,6 +1,6 @@
 # Week 2
 * We agreed on what each one of us is going to work on.
-* Created .png images that we will use on the project.
+* Created .png images on Adobe Photoshop that we will use on the project.
 * Agreed on what we are going to include and what not.
 
 # Week 1
