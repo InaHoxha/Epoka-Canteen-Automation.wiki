@@ -1,5 +1,5 @@
 # Week 2
-*All together we discussed about the problem and all of us through proposing, discussing and agreeing with each other about the functionality and the design of the software
+* All together we discussed about the problem and all of us through proposing, discussing and agreeing with each other about the functionality and the design of the software
 * Prepared a sketch of the software using different frameworks like Adobe XD and Adobe Dreamweaver
 * We discussed on the solution of the main problems
 # Week 1
