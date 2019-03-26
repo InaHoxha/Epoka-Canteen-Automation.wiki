@@ -4,7 +4,7 @@
 * Started a research for the php frameworks that will be used.  
 The framework will be chosen from this list:
      * Laravel
-     * Symphony
+     * Symfony
      * CakePHP
 # Week 1
 * Decided the idea of the project out of three.
