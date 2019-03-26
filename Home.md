@@ -1,15 +1,8 @@
-# Week 2
+# Week 2(26/03/2019-02/04/2019)
 * We discussed about the solution of the problem 
 * We talked about the main design based on the analysis of the problem
 * The functional requirements were discussed 
 * Graphics and main design in the front-end were defined 
-
-
-
-
-
-
-
 
 ***
 # Week 1(12/03/2019-19/03/2019)
