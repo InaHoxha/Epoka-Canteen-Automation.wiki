@@ -1,4 +1,17 @@
 # Week 2
+* We discussed about the solution of the problem 
+* We talked about the main design based on the analysis of the problem
+* The functional requirements were discussed 
+* Graphics and main design in the front-end were defined 
+
+
+
+
+
+
+
+
+***
 # Week 1(12/03/2019-19/03/2019)
 1. 	First the contact information was exchanged  between the members of the group it was decided that the main communication way it would be a Whats up group created for the project
 2.	Project idea : there were three main ideas our team members represented each of which as a main focus has the real life problems that needed a software solution 
