@@ -5,6 +5,6 @@
 * Agreed on what we are going to include and what not.
 
 # Week 1
-* We discussed about the project idea and decided on the best one which was the canteen automation.
-* Shared some personal ideas about the project in general.
+* We discussed on the project and decided on the best one which was the canteen automation.
+* Shared some personal ideas about the software in general.
 * Created a github account.
