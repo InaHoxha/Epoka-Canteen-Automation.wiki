@@ -6,7 +6,7 @@ The framework will be chosen from this list:
      * Laravel
      * Symfony
      * CakePHP
-# Week 1
+# Week 1 (2/03/2019-19/03/2019)
 * Decided the idea of the project out of three.
 * Divided the work and responsibilities within the group.
 * Created a github account and resolved the flagged account problem.
