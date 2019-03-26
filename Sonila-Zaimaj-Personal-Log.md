@@ -1,6 +1,6 @@
 # Week 2 (19/03/2019-26/03/2019)
 * Discussed with the whole group about the functionalities that our software will have.
-* Listed all the pages the software will have. (web based app)
+* Listed all the function that each page of the software will have.
 * Started a research for the frontend frameworks that will be used.  
 
 # Week 1 (12/03/2019-19/03/2019)
