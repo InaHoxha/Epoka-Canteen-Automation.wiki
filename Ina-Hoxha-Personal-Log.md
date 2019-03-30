@@ -7,5 +7,5 @@
 ***
 # Week1
 * Proposed two ideas for the project one of which was chosen 
-* Divided the some work for the group members 
+* Divided  works for the group members 
 * Created a github account 
