@@ -1,3 +1,9 @@
+# Week3 
+* I wrote the product description 
+* Wrote all the user scenarios
+* we all as a group discussed about non functional requirements
+* determined some of the functional requirement
+* reviewed the first draft of the requirements specification
 
 # Week2
 * All together we discussed about the problem and all of us through proposing, discussing and agreeing with each other we predefined the main way our software will work 
