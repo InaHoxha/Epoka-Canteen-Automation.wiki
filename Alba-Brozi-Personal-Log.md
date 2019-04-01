@@ -1,4 +1,4 @@
-# Week 3 (26/03/2019 - 02/03/2019)
+# Week 3 (26/03/2019 - 02/04/2019)
 * Wrote the non functional requirements.
 * Started to learn Laravel framework.
 * Sketched the Student interface, Login interface, Cashier interface.
