@@ -1,7 +1,10 @@
 # Week 3(26/03/2019-02/04/2019)
-* We discussed all together the non functional requirements based on the functional requirements defined in the previous week
-* updated the functional requirements due to new ideas that resulted from the discussion of the group
-* divided the work for the requirements specification document
+1.  We discussed all together the non functional requirements based on the functional requirements defined in the previous week
+2.  updated the functional requirements due to new ideas that resulted from the discussion of the group
+3. divided the work for the requirements specification document:
+          * Albi Cungu, Bajram Cokaj: Sketches and the graphic details
+         *  Alba Brozi: Non functional requirments
+       * Ina Hoxha: Product Description and User Scenarios
 
 # Week 2(26/03/2019-02/04/2019)
 * We discussed about the solution of the problem 
