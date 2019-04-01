@@ -1,3 +1,8 @@
+# Week 3(26/03/2019-02/04/2019)
+* We discussed all together the non functional requirements based on the functional requirements defined in the previous week
+* updated the functional requirements due to new ideas that resulted from the discussion of the group
+* divided the work for the requirements specification document
+
 # Week 2(26/03/2019-02/04/2019)
 * We discussed about the solution of the problem 
 * We talked about the main design based on the analysis of the problem
