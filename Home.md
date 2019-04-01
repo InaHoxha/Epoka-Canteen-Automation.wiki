@@ -2,9 +2,10 @@
 1.  We discussed all together the non functional requirements based on the functional requirements defined in the previous week
 2.  Updated the functional requirements due to new ideas that resulted from the discussion of the group
 3. Divided the work for the requirements specification document:
-* Albi Cungu, Bajram Cokaj: Sketches and the graphic details
-* Alba Brozi: Non functional requirments
-*  Ina Hoxha: Product Description and User Scenarios
+* Albi Cungu, Bajram Cokaj: Sketches and  Graphic details
+* Alba Brozi: Non functional Requirments
+* Ina Hoxha: Product Description and User Scenarios
+* Sonila Zaimaj: Functional Requirements
 
 # Week 2(26/03/2019-02/04/2019)
 * We discussed about the solution of the problem 
