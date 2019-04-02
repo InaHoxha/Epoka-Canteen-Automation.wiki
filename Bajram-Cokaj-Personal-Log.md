@@ -1,3 +1,9 @@
+# Week 3 
+* The group and I discussed on the non-functional requirements.
+* Worked on the sketches on paper.
+* Worked on the design using Adobe XD, Adobe Illustrator and Adobe Photoshop.
+
+
 # Week 2
 * All together we discussed about the problem and all of us through proposing, discussing and agreeing with each other about the functionality and the design of the software
 * Prepared a sketch of the software using different frameworks like Adobe XD and Adobe Dreamweaver
