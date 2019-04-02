@@ -1,7 +1,7 @@
 # Week 3 (26/03/2019 - 02/04/2019)
 * Wrote the non functional requirements.
 * Started to learn Laravel framework.
-* Sketched the Student interface, Login interface, Cashier interface, Epoka Finance interface.
+* Sketched the Student interface, Login interface, Cashier interface.
 * Implemented the log in interface with html and css.
 
 # Week 2 (19/03/2019 - 26/03/2019)
