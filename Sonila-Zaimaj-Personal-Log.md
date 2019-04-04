@@ -1,6 +1,6 @@
 # Week 3 (26/03/2019 - 02/04/2019)
 * Wrote the functional requirements.
-*Discussed with group members for sketches and design.
+* Discussed with group members for sketches and design.
 # Week 2 (19/03/2019-26/03/2019)
 * Discussed with the whole group about the functionalities that our software will have.
 * Listed all the function that each page of the software will have.
