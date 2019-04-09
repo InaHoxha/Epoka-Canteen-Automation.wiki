@@ -1,6 +1,6 @@
 
 # Week 4 (02/04/2019 - 09/04/2019)
-* Worked with My Profie page.
+* Worked with My Profile page.
 # Week 3 (26/03/2019 - 02/04/2019)
 * Wrote the functional requirements.
 * Discussed with group members for sketches and design.
