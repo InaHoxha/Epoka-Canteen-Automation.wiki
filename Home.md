@@ -6,7 +6,7 @@
 2. Sketch of database(Alba Brozi Ina Hoxha)
 3. Use cases(Ina Hoxha)
 4. Graphics for canteen items(Albi Cungu Bajram Cokaj)
-5. Learned how to use SSO with google API(Alba Brozi)
+5. Learned how to use SSO with google API, implemented log in interface with html and CSS(Alba Brozi)
 # Week 3(26/03/2019-02/04/2019)
 1.  We discussed all together the non functional requirements based on the functional requirements defined in the previous week
 2.  Updated the functional requirements due to new ideas that resulted from the discussion of the group
