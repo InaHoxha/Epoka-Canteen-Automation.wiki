@@ -1,3 +1,11 @@
+# Week4(02/04/2019-09/04/2019)
+*  Assign each member of the group pages to implement in Html and CSS.
+* Tasks completed:
+1.My profile page(Sonila Zaimaj)
+2.Sketch of database(Alba Brozi Ina Hoxha)
+3.Use cases(Ina Hoxha)
+4.Graphics for canteen items(Albi Cungu Bajram Cokaj)
+5.Learned how to use SSO with google API(Alba Brozi)
 # Week 3(26/03/2019-02/04/2019)
 1.  We discussed all together the non functional requirements based on the functional requirements defined in the previous week
 2.  Updated the functional requirements due to new ideas that resulted from the discussion of the group
