@@ -1,3 +1,10 @@
+# Week4
+* Discussed the structure of the database and sketched a part of ER diagram with Alba Brozi
+* I wrote the use cases based on scenarios
+***
+
+
+
 # Week3 
 * I wrote the product description 
 * Wrote all the user scenarios
