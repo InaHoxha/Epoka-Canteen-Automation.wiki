@@ -1,8 +1,12 @@
+# Week 4 (02/04/2019 - 09/04/2019)
+* Learned how to implement and use SSO(single sign-on) with Google API.
+* Discussed the structure of the database that will be used and sketched part of the ER diagram with Ina Hoxha.
+
 # Week 3 (26/03/2019 - 02/04/2019)
 * Wrote the non functional requirements.
 * Started to learn Laravel framework.
 * Sketched the Student interface, Login interface, Cashier interface.
-* Implemented the log in interface with html and css.
+* Implemented the log in interface with html and CSS.
 
 # Week 2 (19/03/2019 - 26/03/2019)
 * Discussed with the whole group about the functionalities that our software will have.
