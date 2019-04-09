@@ -1,6 +1,6 @@
 # Week 4
 * Was assigned two tasks in coding and diagrams.
-* Decided to work on the 'change menu' page and use case diagrams.
+* Decided to work on the 'change menu' page (html/css) and the use case diagrams.
 * Designed some food graphics and specific graphics in some pages.
 
 # Week 3
