@@ -1,4 +1,6 @@
-# Week4(02/04/2019-09/04/2019)
+# Week 5 (09/04/2019 - 16/04/2019)
+Midterm exams
+# Week 4 (02/04/2019-09/04/2019)
 *  Assign each member of the group pages to implement in Html and CSS.
 * Tasks completed:
 
