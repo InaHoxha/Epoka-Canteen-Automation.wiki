@@ -1,3 +1,6 @@
+# Week 5(09/04/2019 - 16/04/2019)
+Midterm exams
+
 # Week 4 (02/04/2019 - 09/04/2019)
 * Learned how to implement and use SSO(single sign-on) with Google API.
 * Discussed the structure of the database that will be used and sketched part of the ER diagram with Ina Hoxha.
