@@ -1,3 +1,8 @@
+# Week6
+* Studied Laravel tutorials
+* Finished uses cases 
+
+
 # Week5
 Midterm Exams
 
