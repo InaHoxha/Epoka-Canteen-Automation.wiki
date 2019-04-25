@@ -1,3 +1,8 @@
+# Week5
+Midterm Exams
+
+***
+
 # Week4
 * Discussed the structure of the database and sketched a part of ER diagram with Alba Brozi
 * I wrote the use cases based on scenarios
