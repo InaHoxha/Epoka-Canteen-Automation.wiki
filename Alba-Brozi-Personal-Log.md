@@ -1,6 +1,6 @@
 # Week 6(16/04/2019 - 23/04/2019)
 * Started the activity diagram
-* Continued learning laravel
+* Continued the tutorials for laravel framework
 
 # Week 5(09/04/2019 - 16/04/2019)
 Midterm exams
