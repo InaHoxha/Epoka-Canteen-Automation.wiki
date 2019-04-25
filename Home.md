@@ -1,5 +1,10 @@
+# Week 6 (16/04/2019-23/04/2019)
+* We discussed together as a group about the diagrams 
+* Discussed about some design elements 
+
 # Week 5 (09/04/2019 - 16/04/2019)
 Midterm exams
+
 # Week 4 (02/04/2019-09/04/2019)
 *  Assign each member of the group pages to implement in Html and CSS.
 * Tasks completed:
@@ -9,6 +14,7 @@ Midterm exams
 3. Use cases(Ina Hoxha)
 4. Graphics for canteen items(Albi Cungu Bajram Cokaj)
 5. Learned how to use SSO with google API, implemented log in interface with html and CSS(Alba Brozi)
+
 # Week 3(26/03/2019-02/04/2019)
 1.  We discussed all together the non functional requirements based on the functional requirements defined in the previous week
 2.  Updated the functional requirements due to new ideas that resulted from the discussion of the group
