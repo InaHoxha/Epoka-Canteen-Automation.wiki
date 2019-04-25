@@ -1,6 +1,6 @@
 # Week6
 * Studied Laravel tutorials
-* Finished uses cases 
+*  Edit and finished uses cases 
 
 
 # Week5
