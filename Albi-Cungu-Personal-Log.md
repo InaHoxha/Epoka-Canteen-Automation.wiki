@@ -3,7 +3,7 @@
 * Created more graphics for the site.
 
 # Week 5
-*Midterms
+(Midterms)
 
 # Week 4
 * Was assigned two tasks in coding and diagrams.
