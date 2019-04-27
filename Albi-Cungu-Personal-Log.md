@@ -1,8 +1,8 @@
-#Week 6
+# Week 6
 * Managed some detailes of front end.
 * Created more graphics for the site.
 
-#Week 5
+# Week 5
 *Midterms
 
 # Week 4
