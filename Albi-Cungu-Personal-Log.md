@@ -1,3 +1,10 @@
+#Week 6
+* Managed some detailes of front end.
+* Created more graphics for the site.
+
+#Week 5
+*Midterms
+
 # Week 4
 * Was assigned two tasks in coding and diagrams.
 * Decided to work on the 'change menu' page (html/css) and the use case diagrams.
