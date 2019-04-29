@@ -1,4 +1,8 @@
+# Week 6(16/04/2019 - 23/04/2019)
+* Started the state diagram.
 
+# Week 5(09/04/2019 - 16/04/2019)
+Midterm exams
 # Week 4 (02/04/2019 - 09/04/2019)
 * Worked with My Profile page.
 # Week 3 (26/03/2019 - 02/04/2019)
