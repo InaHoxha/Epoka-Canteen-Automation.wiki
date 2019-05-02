@@ -1,3 +1,7 @@
+# Week 7(23/04/2019 - 30/04/2019)
+* Finished the er diagram with Ina Hoxha.
+* Finished the class diagram with Ina Hoxha.
+
 # Week 6(16/04/2019 - 23/04/2019)
 * Started the activity diagram
 * Continued the tutorials for laravel framework
