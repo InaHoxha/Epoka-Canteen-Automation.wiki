@@ -1,6 +1,11 @@
+# Week 7 
+* In collaboration with Alba Brozi finished class diagram 
+* In collaboration with Alba Brozi finished ER diagram 
+* Review the non-functional requirements 
+
 # Week6
 * Studied Laravel tutorials
-*  Edit and finished uses cases 
+* Edit and finished uses cases 
 
 
 # Week5
