@@ -1,3 +1,10 @@
+# Week 7(23/04/2019-30/04/2019)
+* A part of diagrams works was divided between the group members:
+   1. Class and ER diagram were finished by Alba Brozi and Ina Hoxha 
+   2. A part of Activity Diagram(Log in/out and edit menu) was done by Sonila Zaimaj
+* Front elements were managed by Albi Cungu and Bajram Cokaj
+
+
 # Week 6 (16/04/2019-23/04/2019)
 * We discussed together as a group about the diagrams 
 * Discussed about some design elements 
