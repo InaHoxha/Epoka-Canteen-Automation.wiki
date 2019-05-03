@@ -1,6 +1,6 @@
 
 # Week 6
-* Worked with graphics and design.
+* Worked with graphics and design using Adobe Illustrator and Adobe Photoshop. .
 * Managed the details of the front end.
 
 
