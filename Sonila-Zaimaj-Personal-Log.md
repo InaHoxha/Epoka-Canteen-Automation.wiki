@@ -1,5 +1,5 @@
  # Week 7(23/04/2019-30/04/2019)
-*started with   part of Activity Diagram(Log in,log out and edit menu) 
+* Started with   part of Activity Diagram(Log in,log out and edit menu) 
 # Week 6(16/04/2019 - 23/04/2019)
 * Started the state diagram.
 
