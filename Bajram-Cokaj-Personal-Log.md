@@ -1,6 +1,6 @@
 
 # Week 6
-* Finished with graphics.
+* Worked with graphics and design.
 * Managed the details of the front end.
 
 
