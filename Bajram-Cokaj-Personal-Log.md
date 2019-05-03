@@ -1,4 +1,5 @@
-
+# Week 5 
+*Midterms*
 
 # Week 4
 * Researched about new javascript and animations we can add to the webpage.
