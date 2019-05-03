@@ -31,7 +31,7 @@ Midterm exams
 * Ina Hoxha: Product Description and User Scenarios
 * Sonila Zaimaj: Functional Requirements
 
-# Week 2(26/03/2019-02/04/2019)
+# Week 2(19/03/2019-26/03/2019)
 * We discussed about the solution of the problem 
 * We talked about the main design based on the analysis of the problem
 * The functional requirements were discussed 
