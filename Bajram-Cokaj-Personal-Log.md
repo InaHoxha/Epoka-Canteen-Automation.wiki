@@ -1,3 +1,9 @@
+
+# Week 6
+* Finished with graphics.
+* Managed the details of the front end.
+
+
 # Week 5 
 *Midterms*
 
