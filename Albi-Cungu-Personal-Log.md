@@ -1,5 +1,9 @@
+# Week 7
+* Worked more on the front end.
+* Finished the food thumbnails.
+
 # Week 6
-* Managed some detailes of front end.
+* Managed some details of front end.
 * Created more graphics for the site.
 
 # Week 5
