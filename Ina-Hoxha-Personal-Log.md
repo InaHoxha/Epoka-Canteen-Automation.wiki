@@ -1,3 +1,10 @@
+# Week 8 
+* Reviewed all the functional requirements, assumptions and functional requirements of the first draft. 
+* Started designing sequence and collaboration diagrams. 
+* Continue implementing the front end code.
+
+***
+
 # Week 7 
 * In collaboration with Alba Brozi finished class diagram 
 * In collaboration with Alba Brozi finished ER diagram 
