@@ -1,3 +1,9 @@
+# Week 8(30/04/2019-07/05/2019)
+* Front end code processed(Alba Brozi, Ina Hoxha, Sonila Zaimaj)
+* First draft content reviewed(Ina Hoxha)
+* Object, collaboration, sequence and DFD diagram were discussed and partially designed (Alba Brozi, Ina Hoxha, Sonila Zaimaj)   
+* Sketches review according to the changes made (Albi Cungu, Bajram Cokaj)
+
 # Week 7(23/04/2019-30/04/2019)
 * A part of diagrams works was divided between the group members:
    1. Class and ER diagram were finished by Alba Brozi and Ina Hoxha 
