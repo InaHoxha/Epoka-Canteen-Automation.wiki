@@ -1,3 +1,6 @@
+# Week 8
+* Prepared sketches for the changes made.
+* Finished working on the front elements.
 # Week 7
 * Worked more on the front end.
 * Finished the food thumbnails.
