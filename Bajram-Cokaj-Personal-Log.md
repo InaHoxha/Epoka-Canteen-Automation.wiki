@@ -1,3 +1,7 @@
+# Week 8 
+* Prepared sketches according to the reviews made.
+* Worked on some front end details.
+
 # Week 7 
 * Continued working further on some details for the grapghics.
 * Ideated front end elements. 
