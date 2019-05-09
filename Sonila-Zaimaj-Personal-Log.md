@@ -1,4 +1,8 @@
- # Week 7(23/04/2019-30/04/2019)
+ # Week 8(30/04/2019-07/05/2019)
+* Front end code processed
+* Discussed about  object, collaboration, sequence and DFD diagram.
+* Started with design of DFD level 0 diagram  
+# Week 7(23/04/2019-30/04/2019)
 * Started with   part of Activity Diagram(Log in,log out and edit menu) 
 * Review of state diagram
 # Week 6(16/04/2019 - 23/04/2019)
