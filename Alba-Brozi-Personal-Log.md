@@ -1,3 +1,7 @@
+# Week 8 (30/04/2019 - 07/05/2019)
+* Reviewed non functional requirements for second draft.
+* Started the DFD diagram level 1 and 2.
+* Implemented front end codes.
 # Week 7(23/04/2019 - 30/04/2019)
 * Finished the er diagram with Ina Hoxha.
 * Finished the class diagram with Ina Hoxha.
