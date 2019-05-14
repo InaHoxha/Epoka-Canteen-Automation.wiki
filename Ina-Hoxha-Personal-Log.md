@@ -1,3 +1,11 @@
+# Week 9 
+* Updated functional requirements,scenarios, assumptions and user characteristics. 
+* I did use cases descriptions and diagrams.
+* I did the sequence,collaboration,object,class, deployment, ER and DB schema, DFD level 1 and 2 together with Alba Brozi.
+* Used draw.io to do the sequence, object, class and deployment diagram in computer.
+* Added diagrams and review the document.
+
+
 # Week 8 
 * Reviewed all the functional requirements, assumptions and functional requirements of the first draft. 
 * Started designing sequence and collaboration diagrams. 
