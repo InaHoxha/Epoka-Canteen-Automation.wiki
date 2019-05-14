@@ -8,7 +8,7 @@
     * ER Diagram
     * DB Schema
     * Deployment Diagram
-    * Data Flow Diagram (level 1 and 0)
+    * Data Flow Diagram (level 1 and 2)
 # Week 8 (30/04/2019 - 07/05/2019)
 * Reviewed non functional requirements for second draft.
 * Started the DFD diagram level 1 and 2.
