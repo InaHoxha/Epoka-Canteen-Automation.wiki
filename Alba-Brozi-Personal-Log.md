@@ -1,3 +1,14 @@
+# Week 9 (07/05/2019 - 14/05/2019)
+* Edited the non functional requirements.
+* Together with Ina Hoxha did the listed diagrams:
+    * Sequence Diagram
+    * Collaboration Diagram
+    * Object Diagram
+    * Class Diagram
+    * ER Diagram
+    * DB Schema
+    * Deployment Diagram
+    * Data Flow Diagram (level 1 and 0)
 # Week 8 (30/04/2019 - 07/05/2019)
 * Reviewed non functional requirements for second draft.
 * Started the DFD diagram level 1 and 2.
