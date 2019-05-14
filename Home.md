@@ -3,9 +3,9 @@ This week work consisted in finalizing the 2nd draft
 The whole work about 2nd draft was divided in this way:
 * Albi Cungu updated sketches, used  draw.io to do the state diagrams in computer and finished all the graphics needed for the code together with Bajram Cokaj.
 
-*Alba Brozi  updated non functional requirements, did sequence,collaboration,object,class,ER, DB schema,deployment,DFD(level 1 and 2) together with Ina Hoxha and used draw.io to do ER,DB schema, DFD level 1 and 2 and collaboration diagram in computer.
+* Alba Brozi  updated non functional requirements, did sequence,collaboration,object,class,ER, DB schema,deployment,DFD(level 1 and 2) together with Ina Hoxha and used draw.io to do ER,DB schema, DFD level 1 and 2 and collaboration diagram in computer.
 
-*Bajram Cokaj updated sketches,used draw.io to do the state diagrams in computer and finished all the graphics needed for the code together with Albi Cungu.
+* Bajram Cokaj updated sketches,used draw.io to do the state diagrams in computer and finished all the graphics needed for the code together with Albi Cungu.
 
 * Ina Hoxha updated functional requirements,assumption,scenarios and user characteristics.Made use cases diagram and use cases description. Ina also did sequence,collaboration, object, class, deployment,ER, DB schema and DFD level 1 and 2 diagram together with Alba Brozi.
 Used draw.io to do sequence, object, class and deployment diagram in computer.
