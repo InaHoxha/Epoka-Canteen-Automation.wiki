@@ -1,3 +1,8 @@
+# Week 10
+* Made changes in collaboration,sequence,use cases and state diagrams.
+* Implemented crud class and finished the a part of the client backend mainly order related.
+* Implemented view profile pages.
+
 # Week 9 
 * Updated functional requirements,scenarios, assumptions and user characteristics. 
 * I did use cases descriptions and diagrams.
