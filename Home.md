@@ -1,3 +1,13 @@
+# Week 10 (14/05/2019-21/05/2019)
+In this week some of the requirements were reviewed and changes and the work was divided accordingly. In reviewing and changes made all the team participated.
+* Ina Hoxha made changes in collaboration,sequence, state and use cases  diagrams and started to implement classes about the code.
+* Alba Brozi  made changes in ER diagram, DB schema ,DFD reviewed nonfunctional requirements and implement the login code for both clients and staff.
+* Sonila Zaimaj made changes in activity diagrams and some of the states draw them in draw.io and built and populated the database.
+* Albi Cungu, Bajram Cokaj draw all the reviewed and changed diagrams in draw.io and updated the sketches according to the changes made.
+
+
+
+
 # Week 9(07/05/2019-14/05/2019)
 This week work consisted in finalizing the 2nd draft
 The whole work about 2nd draft was divided in this way:
