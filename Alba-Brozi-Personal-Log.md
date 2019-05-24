@@ -1,3 +1,8 @@
+# Week 10 (14/05/2019 - 21/05/2019)
+* Made changes in the ER diagram, DB schema, DFD diagram
+* Reviewed non functional requirements
+* Login code for client and staff
+* Implemented validation class
 # Week 9 (07/05/2019 - 14/05/2019)
 * Edited the non functional requirements.
 * Together with Ina Hoxha did the listed diagrams:
