@@ -1,3 +1,7 @@
+# Week 10(14/05/2019-21/05/2019)
+* Made changes in activity diagrams and some of the states draw them in draw.io 
+* Built and populated the database
+
 # Week 9(7/05/2019-14/05/2019
 * I did state, activity and DFD level 0 diagram. Used draw.io to do DFD level 0 diagram and all the activity diagrams in computer.
 # Week 8(30/04/2019-07/05/2019)
