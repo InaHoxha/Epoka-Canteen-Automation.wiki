@@ -1,6 +1,15 @@
+# Week 10
+* Drew all the reviewed and changed diagrams in draw.io.
+* Updated the sketches according to the changes made.
+
+# Week 9
+* Updated sketches, used draw.io to do the state diagrams.
+* Finished all the graphics needed for the code together with Bajram Cokaj.
+
 # Week 8
 * Prepared sketches for the changes made.
 * Finished working on the front elements.
+
 # Week 7
 * Worked more on the front end.
 * Finished the food thumbnails.
