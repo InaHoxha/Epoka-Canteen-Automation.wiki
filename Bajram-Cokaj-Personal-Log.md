@@ -1,3 +1,7 @@
+#Week 9
+*  Updated  the sketches,
+*  Used draw.io to do the state diagrams in computer and finished all the graphics needed for the code together with Albi Cungu.
+
 # Week 8 
 * Prepared sketches according to the reviews made.
 * Worked on some front end details.
