@@ -1,3 +1,7 @@
+# Week 10
+* Drew all the reviewed and changed diagrams in draw.io.
+* Updated the sketches according to the changes made.
+
 # Week 9
 *  Updated  the sketches,
 *  Used draw.io to do the state diagrams in computer and finished all the graphics needed for the code together with Albi Cungu.
